@@ -472,19 +472,33 @@ p,li,dd,dt,figcaption,td,th,label{text-wrap:pretty}
 @media(max-width:560px){.scards{grid-template-columns:1fr}.gal .c4{grid-column:span 12}}
 .otaf{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;padding:clamp(12px,3vw,32px)}.otaf img{width:100%}
 @media(max-width:700px){#nbooking .srv{grid-template-columns:1fr!important}.srv .fig img[src*="nbooking-phone"]{max-width:220px;margin:0 auto}}
+.pv{margin-top:-6px;border:1px solid var(--line);border-radius:var(--r);background:#fff;font-size:var(--t-small)}
+.pv summary{cursor:pointer;padding:14px 18px;font-weight:700;min-height:44px}.pv[open] summary{border-bottom:1px solid var(--line)}
+.pv dl{margin:0;padding:6px 18px 14px}.pv dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}.pv dl div:first-child{border-top:0}
+.pv dt{font-weight:700}.pv dd{margin:0;color:var(--mute);line-height:1.65}
+@media(max-width:560px){.pv dl div{grid-template-columns:1fr;gap:2px}}
 </style>
 <section class="sec soft"><div class="wrap">
 <div class="ci"><div><small>이메일</small><b>hello@tripicka.com</b></div><div><small>전화</small><b class="num">0507-1374-6126</b></div><div><small>상담 시간</small><b>평일 오전 9:00 ~ 오후 6:00</b><span style="font-size:14px;color:var(--mute)"> 주말·공휴일 휴무</span></div></div>
 <form class="fm" id="cform" novalidate>
-<label for="c-name">이름/직함 <i>(필수)</i><input type="text" id="c-name" autocomplete="name"></label>
-<label for="c-co">업체명 <i>(필수)</i><input type="text" id="c-co" autocomplete="organization"></label>
-<label for="c-mail">이메일 <i>(필수)</i><input type="email" id="c-mail" autocomplete="email"></label>
-<label for="c-tel">연락처 <i>(필수)</i><input type="tel" id="c-tel" autocomplete="tel" placeholder="010-0000-0000"></label>
-<label for="c-url">홈페이지 URL <i>(필수)</i><input type="url" id="c-url" placeholder="https://"></label>
-<fieldset><legend>문의 종류 <i>(필수, 다중 선택 가능)</i></legend><div class="opts"><label><input type="checkbox" id="c-k0" name="kind"> 통합 바이럴</label><label><input type="checkbox" id="c-k1" name="kind"> 브랜드 SNS운영</label><label><input type="checkbox" id="c-k2" name="kind"> 퍼포먼스 마케팅</label><label><input type="checkbox" id="c-k3" name="kind"> N예약 운영 대행</label><label><input type="checkbox" id="c-k4" name="kind"> OTA 판매 대행</label><label><input type="checkbox" id="c-k5" name="kind"> 종합 디자인</label><label><input type="checkbox" id="c-k6" name="kind"> 기타</label></div></fieldset>
-<fieldset><legend>트리피카를 알게된 경로 <i>(필수)</i></legend><div class="opts"><label><input type="radio" id="c-r0" name="route"> 검색광고</label><label><input type="radio" id="c-r1" name="route"> 인스타그램/페이스북</label><label><input type="radio" id="c-r2" name="route"> 네이버 카페</label><label><input type="radio" id="c-r3" name="route"> 네이버 블로그</label><label><input type="radio" id="c-r4" name="route"> 이메일 광고</label><label><input type="radio" id="c-r5" name="route"> 기타</label></div></fieldset>
-<label for="c-body">문의 내용 <i>(필수)</i><textarea id="c-body"></textarea></label>
-<label class="agree" for="c-agree"><input type="checkbox" id="c-agree"><span>개인정보 수집 및 이용에 동의합니다. <i>(필수)</i> 처리방침 전문은 <a href="https://www.tripicka.co.kr/contact">기존 문의 페이지</a>에서 확인할 수 있습니다.</span></label>
+<label for="c-name"><span>이름/직함 <i>(필수)</i></span><input type="text" id="c-name" autocomplete="name"></label>
+<label for="c-co"><span>업체명 <i>(필수)</i></span><input type="text" id="c-co" autocomplete="organization"></label>
+<label for="c-mail"><span>이메일 <i>(필수)</i></span><input type="email" id="c-mail" autocomplete="email"></label>
+<label for="c-tel"><span>연락처 <i>(필수)</i></span><input type="tel" id="c-tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+<label for="c-url"><span>홈페이지 URL <i>(필수)</i></span><input type="url" id="c-url" placeholder="https://"></label>
+<fieldset><legend><span>문의 종류 <i>(필수, 다중 선택 가능)</i></span></legend><div class="opts"><label><input type="checkbox" id="c-k0" name="kind"> 통합 바이럴</label><label><input type="checkbox" id="c-k1" name="kind"> 브랜드 SNS운영</label><label><input type="checkbox" id="c-k2" name="kind"> 퍼포먼스 마케팅</label><label><input type="checkbox" id="c-k3" name="kind"> N예약 운영 대행</label><label><input type="checkbox" id="c-k4" name="kind"> OTA 판매 대행</label><label><input type="checkbox" id="c-k5" name="kind"> 종합 디자인</label><label><input type="checkbox" id="c-k6" name="kind"> 기타</label></div></fieldset>
+<fieldset><legend><span>트리피카를 알게된 경로 <i>(필수)</i></span></legend><div class="opts"><label><input type="radio" id="c-r0" name="route"> 검색광고</label><label><input type="radio" id="c-r1" name="route"> 인스타그램/페이스북</label><label><input type="radio" id="c-r2" name="route"> 네이버 카페</label><label><input type="radio" id="c-r3" name="route"> 네이버 블로그</label><label><input type="radio" id="c-r4" name="route"> 이메일 광고</label><label><input type="radio" id="c-r5" name="route"> 기타</label></div></fieldset>
+<label for="c-body"><span>문의 내용 <i>(필수)</i></span><textarea id="c-body"></textarea></label>
+<label class="agree" for="c-agree"><input type="checkbox" id="c-agree"><span>개인정보 수집 및 이용에 동의합니다. <i>(필수)</i></span></label>
+<details class="pv"><summary>개인정보 수집·이용 안내 보기</summary>
+<dl>
+<div><dt>수집 항목</dt><dd>이름/직함, 업체명, 이메일, 연락처, 홈페이지 URL, 문의 종류, 알게된 경로, 문의 내용</dd></div>
+<div><dt>수집·이용 목적</dt><dd>문의 내용 확인, 상담 및 회신</dd></div>
+<div><dt>보유 기간</dt><dd>상담 종료 후 1년간 보관한 뒤 파기합니다. 그 전에 삭제를 요청하시면 바로 파기합니다.</dd></div>
+<div><dt>처리 위탁</dt><dd>문의 메일 전송을 위해 FormSubmit(Devro LABS, 해외 사업자)을 이용하며, 입력하신 내용은 이 서비스의 서버를 거쳐 트리피카 메일로 전달됩니다.</dd></div>
+<div><dt>동의 거부</dt><dd>동의하지 않으실 수 있으며, 이 경우 문의 양식 접수가 제한됩니다. 전화 또는 이메일로 문의하실 수 있습니다.</dd></div>
+<div><dt>문의처</dt><dd>주식회사 트리피카 · hello@tripicka.com · 0507-1374-6126</dd></div>
+</dl></details>
 <input type="text" id="c-hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><div><button class="btn" type="submit">문의하기</button></div>
 <p class="msg" id="cmsg" role="status" hidden></p>
 </form></div></section>
